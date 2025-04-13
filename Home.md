@@ -32,12 +32,9 @@ Visual Studio Code is a free, lightweight code editor by Microsoft. It supports 
 
 Open terminal in VSCode (`Ctrl + ~`) and run:
 
-```bash
-python --version
-
 If Python is installed correctly, you should see the version number.
 
-✍️ Step 4: Create and Run Your First Python File
+## Step 4: Create and Run Your First Python File
 Create a new file: hello.py
 
 Add the following code:
@@ -46,23 +43,23 @@ print("Hello, VSCode!")
 Right-click the file and select Run Python File in Terminal.
 
 
-🛠️ Optional: Useful Extensions
-Python by Microsoft ✅
+## Optional: Useful Extensions
+1. Python by Microsoft ✅
 
-Pylance for better language support
+2. Pylance for better language support
 
-Prettier for code formatting
+3. Prettier for code formatting
 
-GitLens for Git integration
+4. GitLens for Git integration
 
-🧩 Troubleshooting
+## Troubleshooting
 Python not recognized?
 Add Python to your system PATH.
 
 Wrong interpreter?
 Press Ctrl+Shift+P, type Python: Select Interpreter, and choose the correct one.
 
-🎯 What's Next?
+## What's Next?
 Set up virtual environments
 
 Explore VSCode's debugging features
