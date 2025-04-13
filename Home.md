@@ -35,3 +35,37 @@ Open terminal in VSCode (`Ctrl + ~`) and run:
 ```bash
 python --version
 
+If Python is installed correctly, you should see the version number.
+
+✍️ Step 4: Create and Run Your First Python File
+Create a new file: hello.py
+
+Add the following code:
+print("Hello, VSCode!")
+
+Right-click the file and select Run Python File in Terminal.
+
+
+🛠️ Optional: Useful Extensions
+Python by Microsoft ✅
+
+Pylance for better language support
+
+Prettier for code formatting
+
+GitLens for Git integration
+
+🧩 Troubleshooting
+Python not recognized?
+Add Python to your system PATH.
+
+Wrong interpreter?
+Press Ctrl+Shift+P, type Python: Select Interpreter, and choose the correct one.
+
+🎯 What's Next?
+Set up virtual environments
+
+Explore VSCode's debugging features
+
+Connect VSCode with GitHub for version control
+
